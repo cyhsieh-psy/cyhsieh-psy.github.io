@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor based in the [Department of Psychology, National Chung Cheng University](https://psy.ccu.edu.tw/?Lang=en), Chiayi, Taiwan. I received my PhD from [Department of Psychology, Royal Holloway, Unversity of London](https://www.linkedin.com/company/rhul-psychology/), in 2026, under the supervision of Prof. Kathleen Rastle, Prof. Marco Marelli, and Prof. Chris Watkins.
+I am an Assistant Professor in the [Department of Psychology, National Chung Cheng University](https://psy.ccu.edu.tw/?Lang=en), Chiayi, Taiwan. I received my PhD from [Department of Psychology, Royal Holloway, Unversity of London](https://www.linkedin.com/company/rhul-psychology/), in 2026, under the supervision of Prof. Kathleen Rastle, Prof. Marco Marelli, and Prof. Chris Watkins.
 
 # Research Interest
 
